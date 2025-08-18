@@ -5,12 +5,12 @@ services:
     buildCommand: |
       pip install -r requirements.txt
       python fryday_vibes/manage.py collectstatic --noinput
-    startCommand: gunicorn fryday_vibes.fryday_vibes.wsgi:application --chdir fryday_vibes
+    startCommand: gunicorn fryday_vibes.wsgi:application --chdir .
     envVars:
       - key: PYTHON_VERSION
         value: 3.9.0
       - key: PYTHONPATH
-        value: /opt/render/project/src/backend
+        value: /opt/render/project/src/backend/fryday_vibes
       - key: DJANGO_SETTINGS_MODULE
         value: fryday_vibes.settings
       - key: PYTHONUNBUFFERED
