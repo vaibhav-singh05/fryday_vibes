@@ -1,1 +1,0 @@
-web: gunicorn fryday_vibes.wsgi:application
